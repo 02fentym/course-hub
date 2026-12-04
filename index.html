@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Course Hub: your path</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/map.css">
+</head>
+<body>
+<header class="hud">
+  <button class="banner" id="banner" type="button" aria-label="Scroll to your current lesson">
+    <span class="banner-icon" id="bannerIcon" aria-hidden="true"></span>
+    <span><b id="bannerTitle">Course Hub</b><small id="bannerSub"></small></span>
+  </button>
+  <div class="stats">
+    <span class="chip" title="Stars earned"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-star"/></svg><b id="stars">0</b><span class="sr">stars</span></span>
+    <span class="chip" title="Lessons finished"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-flag"/></svg><b id="done">0/50</b><span class="sr">lessons finished</span></span>
+    <button class="round" id="theme" type="button" aria-pressed="false" aria-label="Night mode"><svg viewBox="0 0 24 24" aria-hidden="true"><use id="themeIcon" href="#i-moon"/></svg></button>
+  </div>
+</header>
+
+<main id="world" aria-label="Course path. Unit 1 is at the bottom; scroll up to look ahead."></main>
+
+<nav class="dock" aria-label="Map shortcuts">
+  <button class="big" id="jump" type="button">My lesson</button>
+  <button class="small" id="reset" type="button">Reset demo</button>
+  <span class="note">Demo progress, saved in this browser. <a href="signin.html">Sign-in preview</a></span>
+</nav>
+
+<div class="card" id="card" role="dialog" aria-labelledby="cardTitle" hidden>
+  <button class="x" id="close" type="button" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-x"/></svg></button>
+  <h2 id="cardTitle"></h2>
+  <p id="cardText"></p>
+  <div class="card-stars" id="cardStars"></div>
+  <button class="big" id="primary" type="button"></button>
+  <button class="link" id="simulate" type="button"></button>
+</div>
+<p class="toast" id="toast" role="status" aria-live="polite"></p>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 2.2l2.9 6 6.600.9-4.8 4.600 1.200 6.500L12 17.1l-5.900 3.100 1.200-6.500L2.500 9.100l6.600-.9z" stroke-linejoin="round" stroke-width="1.6" fill="#ffd23f" stroke="#b86b00"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><path d="M7.5 11V8a4.500 4.500 0 019 0v3" fill="none" stroke="currentColor" stroke-width="2.600"/><rect x="4.500" y="10" width="15" height="11.500" rx="3.500" fill="currentColor"/><circle cx="12" cy="15" r="1.900" fill="#fff"/><path d="M12 15v3.200" stroke="#fff" stroke-width="1.800" stroke-linecap="round"/></symbol>
+  <symbol id="i-flag" viewBox="0 0 24 24"><path d="M5 22V3" stroke="#7a4a21" stroke-width="2.600" stroke-linecap="round"/><path d="M6 4h13l-3.500 4.500L19 13H6z" fill="#ff6b4a" stroke="#b3361d" stroke-width="1.400" stroke-linejoin="round"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path d="M19.500 15.500A9 9 0 018.500 4.500 9 9 0 1019.500 15.500z" fill="currentColor"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5" fill="currentColor"/><path d="M12 1.500v3M12 19.500v3M1.500 12h3M19.500 12h3M4.600 4.600l2.100 2.100M17.300 17.300l2.100 2.100M19.400 4.600l-2.100 2.100M6.700 17.300l-2.100 2.100" stroke="currentColor" stroke-width="2.400" stroke-linecap="round"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="3.200" stroke-linecap="round"/></symbol>
+</svg>
+<script src="js/art.js"></script>
+<script src="js/map.js"></script>
+</body>
+</html>

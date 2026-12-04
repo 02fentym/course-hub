@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sign in | Course Hub</title>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700&family=Nunito:wght@500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/lesson.css">
+<style>
+body{justify-content:center;align-items:center;padding:16px;min-height:100vh}
+form{width:min(380px,100%);background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:28px;display:flex;flex-direction:column;gap:14px;box-shadow:0 18px 40px #1a0f3a1f}
+label{font-weight:800;font-size:14px;display:flex;flex-direction:column;gap:4px}
+input{font:inherit;color:var(--soft);background:var(--code-bg);border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+p{font-size:14px;color:var(--soft)}
+</style>
+</head>
+<body>
+<form action="index.html">
+  <h2>Course Hub</h2>
+  <p>Preview of the sign-in screen. Accounts are not connected yet, the boxes cannot be edited, and nothing is sent.</p>
+  <label>School email<input type="email" value="student@example.com" readonly></label>
+  <label>Password<input type="password" value="preview-only" readonly></label>
+  <button class="primary">Sign in</button>
+  <p>Your teacher will create your account.</p>
+</form>
+<script>
+try { if ((JSON.parse(localStorage.getItem('coursehub-demo-2'))?.night) ?? matchMedia('(prefers-color-scheme: dark)').matches) document.documentElement.classList.add('night'); } catch {}
+</script>
+</body>
+</html>

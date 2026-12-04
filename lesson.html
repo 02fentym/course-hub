@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>1.1 Output | Course Hub</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700&family=Nunito:wght@500;700;800&family=Source+Code+Pro:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/codemirror.min.css">
+<link rel="stylesheet" href="css/lesson.css">
+</head>
+<body>
+<header>
+  <a class="back" href="index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg><span>Map</span></a>
+  <h1>1.1 Output</h1>
+  <ol class="steps" id="steps" aria-label="Lesson steps"></ol>
+  <button class="icon" id="theme" type="button" aria-pressed="false" aria-label="Dark mode"><svg viewBox="0 0 24 24" aria-hidden="true"><path id="themePath" d=""/></svg></button>
+</header>
+
+<main>
+  <section class="read" aria-labelledby="stepTitle">
+    <div class="text" id="text">
+      <h2 id="stepTitle" tabindex="-1"></h2>
+      <div id="teach"></div>
+      <div class="task"><h3>Your task</h3><div id="task"></div><pre class="expected" id="expected" aria-label="Expected output"></pre></div>
+      <details id="hintBox"><summary>Show a hint</summary><div id="hint"></div></details>
+    </div>
+    <nav class="pager">
+      <button class="plain" id="prev" type="button">Back</button>
+      <span id="count"></span>
+      <button class="primary" id="next" type="button">Continue</button>
+    </nav>
+  </section>
+
+  <section class="work" aria-label="Your code">
+    <div class="bar">
+      <span class="file" id="file">Main.java</span>
+      <button class="plain" id="reset" type="button">Reset code</button>
+    </div>
+    <div class="editor"><textarea id="code" spellcheck="false" aria-label="Java code"></textarea></div>
+    <div class="actions">
+      <button class="secondary" id="run" type="button">Run</button>
+      <button class="primary" id="check" type="button">Check</button>
+      <span class="status" id="status" role="status">Starting Java…</span>
+    </div>
+    <div class="results">
+      <div class="verdict" id="verdict" aria-live="polite" hidden></div>
+      <h3>Output</h3>
+      <pre id="output" class="empty">Press Run to see what your program prints.</pre>
+      <p class="credit">Java runs in your browser. <a href="https://cheerpj.com" target="_blank" rel="noopener">Built with CheerpJ</a></p>
+    </div>
+  </section>
+</main>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/codemirror.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/mode/clike/clike.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/addon/edit/matchbrackets.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/addon/edit/closebrackets.min.js"></script>
+<script src="https://cjrtnc.leaningtech.com/5.0/loader.js"></script>
+<script src="js/java.js"></script>
+<script src="js/lesson-1-1.js"></script>
+<script src="js/lesson.js"></script>
+</body>
+</html>
