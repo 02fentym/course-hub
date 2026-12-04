@@ -99,7 +99,11 @@ async function go(checking) {
     out.className = r.ok && !/^(java\.|Exception)/m.test(r.output) ? '' : 'error';
     out.textContent = r.output || (r.ok ? 'Your program ran but printed nothing.' : 'Java could not compile this program.');
     const crashed = out.className === 'error' && r.ok;
-    if (!r.ok || crashed) {
+    if (r.timedOut) {
+      if (r.output.length > 2000) out.textContent = r.output.slice(0, 2000) + '\n… (more output not shown)';
+      verdict('fail', 'Your program ran too long and was stopped', `It was still running after ${r.seconds} seconds. A loop is probably never ending, so check that its condition can become false.`);
+      if (checking) state.misses++;
+    } else if (!r.ok || crashed) {
       verdict('fail', r.ok ? 'Your program stopped with an error' : 'Java found a mistake before running', esc(help(r.output) || 'Read the message below. It includes the line number.'));
       if (checking) state.misses++;
     } else if (checking) {
